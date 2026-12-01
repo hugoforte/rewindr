@@ -1,0 +1,1369 @@
+{
+  "format": "rewindr-pack",
+  "version": 1,
+  "id": "starter",
+  "name": "Starter pack",
+  "license": "CC0-1.0",
+  "songs": [
+    {
+      "id": "the-penguins-earth-angel",
+      "title": "Earth Angel",
+      "artist": "The Penguins",
+      "year": 1954,
+      "spotify": "7GnMzVWOHLBPcfco4L1GtE",
+      "yearSource": "1954 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0310225d-08eb-4368-bee8-050cfcd7893a first released 1954-09; Wikidata Q281624 published 1954-10-01"
+    },
+    {
+      "id": "chuck-berry-maybellene",
+      "title": "Maybellene",
+      "artist": "Chuck Berry",
+      "year": 1955,
+      "spotify": "1Hkss6WnrQJclJdU2sMi0n",
+      "yearSource": "1955 per MusicBrainz, Wikidata, curator; MusicBrainz recording 00cc00aa-7859-43b3-9293-4766554eeb87 first released 1955; Wikidata Q2080355 published 1955-07-01"
+    },
+    {
+      "id": "the-platters-only-you-and-you-alone",
+      "title": "Only You (And You Alone)",
+      "artist": "The Platters",
+      "year": 1955,
+      "spotify": "3NhqNUMkRhHxEHbQ3bUaCc",
+      "yearSource": "1955 per MusicBrainz, curator; MusicBrainz recording 21c1dc9c-a40a-4281-9df8-64be86bc958f first released 1955-11; Wikidata Q1463811 published 1954-01-01"
+    },
+    {
+      "id": "elvis-presley-heartbreak-hotel",
+      "title": "Heartbreak Hotel",
+      "artist": "Elvis Presley",
+      "year": 1956,
+      "spotify": "4qt9215OC3AvlOB4wCNbVN",
+      "yearSource": "1956 per MusicBrainz, Wikidata, curator; MusicBrainz recording 35a80fe5-10d1-4ab3-94a9-9d21fef795cf first released 1956-01-27; Wikidata Q1343509 published 1956-01-01"
+    },
+    {
+      "id": "elvis-presley-jailhouse-rock",
+      "title": "Jailhouse Rock",
+      "artist": "Elvis Presley",
+      "year": 1957,
+      "spotify": "2af8ciCDPfvUbmmFezUWFZ",
+      "yearSource": "1957 per MusicBrainz, Wikidata, curator; MusicBrainz recording 137b53e7-57e3-4a07-85e3-fcf733ae0a0d first released 1957-09-24; Wikidata Q739731 published 1957-11-01"
+    },
+    {
+      "id": "jerry-lee-lewis-whole-lotta-shakin-goin-on",
+      "title": "Whole Lotta Shakin' Goin' On",
+      "artist": "Jerry Lee Lewis",
+      "year": 1957,
+      "spotify": "50cv23SC1GFDE5TJnofg7X",
+      "yearSource": "1957 per MusicBrainz, curator; MusicBrainz recording c6247fa3-b825-460a-b6bd-490319a1b887 first released 1957-03-15"
+    },
+    {
+      "id": "the-crickets-that-ll-be-the-day",
+      "title": "That'll Be the Day",
+      "artist": "The Crickets",
+      "year": 1957,
+      "spotify": "71fdocVjG8vHUovSdEpdpb",
+      "yearSource": "1957 per MusicBrainz, Wikidata, curator; MusicBrainz recording 148bac14-e0c9-46d1-9f76-8aecb38362cd first released 1957-05-27; Wikidata Q5251956 published 1957-05-27"
+    },
+    {
+      "id": "buddy-holly-peggy-sue",
+      "title": "Peggy Sue",
+      "artist": "Buddy Holly",
+      "year": 1957,
+      "spotify": "494Xb9e36r0VFetPQuIfiA",
+      "yearSource": "1957 per Wikidata, curator; MusicBrainz recording 88945d6e-c094-497b-a383-032762f4d9b0 first released 1958; Wikidata Q1454909 published 1957-09-20"
+    },
+    {
+      "id": "paul-anka-diana",
+      "title": "Diana",
+      "artist": "Paul Anka",
+      "year": 1957,
+      "spotify": "0FXYORye18luPJz5rMKv8O",
+      "yearSource": "1957 per MusicBrainz, curator; MusicBrainz recording 8289ea80-fa72-4af3-9f7b-a711791e6fe8 first released 1957-06"
+    },
+    {
+      "id": "ritchie-valens-la-bamba",
+      "title": "La Bamba",
+      "artist": "Ritchie Valens",
+      "year": 1958,
+      "spotify": "5eFYrtYDPVsjMsOtcjMQnP",
+      "yearSource": "1958 per MusicBrainz, curator; MusicBrainz recording ca761827-c9d4-4a44-9dea-0eec9df14ed4 first released 1958-11-17"
+    },
+    {
+      "id": "eddie-cochran-summertime-blues",
+      "title": "Summertime Blues",
+      "artist": "Eddie Cochran",
+      "year": 1958,
+      "spotify": "1r3EfEj8z7TfMMxNlB6xf9",
+      "yearSource": "1958 per MusicBrainz, Wikidata, curator; MusicBrainz recording f35a6e0f-12af-4728-ae34-6c9d8b5cfcb4 first released 1958; Wikidata Q1513756 published 1958-01-01"
+    },
+    {
+      "id": "the-everly-brothers-all-i-have-to-do-is-dream",
+      "title": "All I Have to Do Is Dream",
+      "artist": "The Everly Brothers",
+      "year": 1958,
+      "spotify": "4uiRlVrJMZs2OK3cdnONPr",
+      "yearSource": "1958 per MusicBrainz, Wikidata, curator; MusicBrainz recording dcda3bf4-86c6-46d3-b101-1a761de322f2 first released 1958-04-07; Wikidata Q2504150 published 1958-04-21"
+    },
+    {
+      "id": "domenico-modugno-nel-blu-dipinto-di-blu",
+      "title": "Nel blu dipinto di blu",
+      "artist": "Domenico Modugno",
+      "year": 1958,
+      "spotify": "0aHF6drKFMYZzVOj6w4XD1",
+      "yearSource": "1958 per MusicBrainz, Wikidata, curator; MusicBrainz recording 057c3503-76ef-4636-8e78-a73ba25f1076 first released 1958-07-07; Wikidata Q598412 published 1958-01-01"
+    },
+    {
+      "id": "bobby-darin-dream-lover",
+      "title": "Dream Lover",
+      "artist": "Bobby Darin",
+      "year": 1959,
+      "spotify": "6iwYgEl6zoCWKJD3YwmELa",
+      "yearSource": "1959 per Wikidata, curator; MusicBrainz recording 5f5172be-34d5-4072-84ae-6b6516c7bf12 first released 1960-08; Wikidata Q256098 published 1959-01-01"
+    },
+    {
+      "id": "ray-charles-what-d-i-say",
+      "title": "What'd I Say",
+      "artist": "Ray Charles",
+      "year": 1959,
+      "spotify": "6h4rAPuTPv0iAI1NaF2SRL",
+      "yearSource": "1959 per Wikidata, curator; MusicBrainz recording 5e0904fc-b634-41dc-a955-574118b8c6ce first released 1960; Wikidata Q1113979 published 1959-01-01"
+    },
+    {
+      "id": "paul-anka-put-your-head-on-my-shoulder",
+      "title": "Put Your Head on My Shoulder",
+      "artist": "Paul Anka",
+      "year": 1959,
+      "spotify": "7eqNATKM78MkWP6aHGXHEV",
+      "yearSource": "1959 per MusicBrainz, curator; MusicBrainz recording 32600357-a978-4b2f-964c-5d7c1f345b62 first released 1959"
+    },
+    {
+      "id": "ben-e-king-stand-by-me",
+      "title": "Stand by Me",
+      "artist": "Ben E. King",
+      "year": 1961,
+      "spotify": "3SdTKo2uVsxFblQjpScoHy",
+      "yearSource": "1961 per Wikidata, curator; MusicBrainz recording 587d91a2-da74-48da-849d-c4121aace66b first released 1962; Wikidata Q1513654 published 1961-01-01"
+    },
+    {
+      "id": "ray-charles-hit-the-road-jack",
+      "title": "Hit the Road Jack",
+      "artist": "Ray Charles",
+      "year": 1961,
+      "spotify": "5dUMh0ugelpKfoFp3qChuK",
+      "yearSource": "1961 per MusicBrainz, Wikidata, curator; MusicBrainz recording b9006f15-4942-4981-97b1-f4a82fc7472c first released 1961; Wikidata Q131736555 published 1961-01-01"
+    },
+    {
+      "id": "the-ronettes-be-my-baby",
+      "title": "Be My Baby",
+      "artist": "The Ronettes",
+      "year": 1963,
+      "spotify": "4omQXEF9TDkGr9XKB67vwD",
+      "yearSource": "1963 per MusicBrainz, Wikidata, curator; MusicBrainz recording 10e84089-c1ff-47f0-8d50-26ed43f53f87 first released 1963; Wikidata Q812819 published 1963-01-01"
+    },
+    {
+      "id": "the-beatles-i-want-to-hold-your-hand",
+      "title": "I Want to Hold Your Hand",
+      "artist": "The Beatles",
+      "year": 1963,
+      "spotify": "5J3Mf6dyqeGy67yuQ7ql9B",
+      "yearSource": "1963 per MusicBrainz, Wikidata, curator; MusicBrainz recording e9433409-2786-4194-8dfb-9427e6ba34d2 first released 1963-11-29; Wikidata Q609104 published 1963-01-01"
+    },
+    {
+      "id": "the-animals-the-house-of-the-rising-sun",
+      "title": "The House of the Rising Sun",
+      "artist": "The Animals",
+      "year": 1964,
+      "spotify": "5UZ7gcRf05itEkczuESp0J",
+      "yearSource": "1964 per MusicBrainz, curator; MusicBrainz recording 1c4f7312-2f9f-4188-93c9-00971318f92c first released 1964-05-25; Wikidata Q478928"
+    },
+    {
+      "id": "roy-orbison-oh-pretty-woman",
+      "title": "Oh, Pretty Woman",
+      "artist": "Roy Orbison",
+      "year": 1964,
+      "spotify": "3NWiIsPTxZP8ZIdHMrwn2l",
+      "yearSource": "1964 per MusicBrainz, Wikidata, curator; MusicBrainz recording f708a6a9-cd27-47f0-b929-625bc8f96e36 first released 1964-11; Wikidata Q1472773 published 1964-08-26"
+    },
+    {
+      "id": "the-kinks-you-really-got-me",
+      "title": "You Really Got Me",
+      "artist": "The Kinks",
+      "year": 1964,
+      "spotify": "2PoKUPMcRHYRCKOUyaleWy",
+      "yearSource": "1964 per MusicBrainz, Wikidata, curator; MusicBrainz recording 7491cee5-32f2-4d5e-82d1-9823418e38fb first released 1964-08-04; Wikidata Q572709 published 1964-08-04"
+    },
+    {
+      "id": "the-temptations-my-girl",
+      "title": "My Girl",
+      "artist": "The Temptations",
+      "year": 1964,
+      "spotify": "697Ea7YLGGB4LYG7Lzv35O",
+      "yearSource": "1964 per MusicBrainz, Wikidata, curator; MusicBrainz recording 20896def-8ca1-4c8a-855a-97873318e881 first released 1964-12-21; Wikidata Q1541182 published 1964-12-21"
+    },
+    {
+      "id": "the-righteous-brothers-you-ve-lost-that-lovin-feelin",
+      "title": "You've Lost That Lovin' Feelin'",
+      "artist": "The Righteous Brothers",
+      "year": 1964,
+      "spotify": "5GMw6X6BbCDGO9gApQYRSa",
+      "yearSource": "1964 per MusicBrainz, Wikidata, curator; MusicBrainz recording 49387840-ed7f-4098-8090-3c6ddf6c0634 first released 1964-12; Wikidata Q1487396 published 1964-11-01"
+    },
+    {
+      "id": "the-rolling-stones-i-can-t-get-no-satisfaction",
+      "title": "(I Can't Get No) Satisfaction",
+      "artist": "The Rolling Stones",
+      "year": 1965,
+      "spotify": "7i0GRg4OOImfw5DDGka9mP",
+      "yearSource": "1965 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6c8f3756-fbad-4623-bf69-05076eb7ff0e first released 1965; Wikidata Q158553 published 1965-01-01"
+    },
+    {
+      "id": "bob-dylan-like-a-rolling-stone",
+      "title": "Like a Rolling Stone",
+      "artist": "Bob Dylan",
+      "year": 1965,
+      "spotify": "0Muez8ucUqZMXIaYONOgF2",
+      "yearSource": "1965 per Wikidata, curator; MusicBrainz recording 446b714c-2810-4560-a603-6372e26d8a04 first released 1966-03-27; Wikidata Q214430 published 1965-01-01"
+    },
+    {
+      "id": "james-brown-i-got-you-i-feel-good",
+      "title": "I Got You (I Feel Good)",
+      "artist": "James Brown",
+      "year": 1965,
+      "spotify": "6l3cB7zSUlu7XJuVNkogQS",
+      "yearSource": "1965 per Wikidata, curator; MusicBrainz recording 52242ab5-7d4e-4d42-a253-a97d42827993 first released 1966; Wikidata Q428251 published 1965-10-01"
+    },
+    {
+      "id": "the-mamas-and-the-papas-california-dreamin",
+      "title": "California Dreamin'",
+      "artist": "The Mamas & the Papas",
+      "year": 1965,
+      "spotify": "63rva3TBizr6x1Yp5uwKfD",
+      "yearSource": "1965 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0d03f94c-ea55-4b77-b4b4-7b42d993d473 first released 1965-11; Wikidata Q1026811 published 1965-01-01"
+    },
+    {
+      "id": "the-beach-boys-good-vibrations",
+      "title": "Good Vibrations",
+      "artist": "The Beach Boys",
+      "year": 1966,
+      "spotify": "1b4QRESWX0r0JSpFmRHCew",
+      "yearSource": "1966 per MusicBrainz, Wikidata, curator; MusicBrainz recording 3ad31947-ae54-4409-aeaa-8dbd16c3825f first released 1966-10-10; Wikidata Q842176 published 1966-10-10"
+    },
+    {
+      "id": "aretha-franklin-respect",
+      "title": "Respect",
+      "artist": "Aretha Franklin",
+      "year": 1967,
+      "spotify": "1DzKS1j1XiKJ5HN9bnFGO0",
+      "yearSource": "1967 per MusicBrainz, curator; MusicBrainz recording 2a55eef9-5299-40a1-8740-4da256363efa first released 1967"
+    },
+    {
+      "id": "van-morrison-brown-eyed-girl",
+      "title": "Brown Eyed Girl",
+      "artist": "Van Morrison",
+      "year": 1967,
+      "spotify": "3yrSvpt2l1xhsV9Em88Pul",
+      "yearSource": "1967 per MusicBrainz, Wikidata, curator; MusicBrainz recording d636857f-afca-434e-8d2c-56a61bcdd97c first released 1967; Wikidata Q475031 published 1967-06-01"
+    },
+    {
+      "id": "marvin-gaye-and-tammi-terrell-ain-t-no-mountain-high-enough",
+      "title": "Ain't No Mountain High Enough",
+      "artist": "Marvin Gaye & Tammi Terrell",
+      "year": 1967,
+      "spotify": "5VKURKW25ync9ffIg6UqRa",
+      "yearSource": "1967 per MusicBrainz, Wikidata, curator; MusicBrainz recording c3350d02-af15-457c-9862-e800bd3982fa first released 1967; Wikidata Q2828126 published 1967-01-01"
+    },
+    {
+      "id": "the-monkees-daydream-believer",
+      "title": "Daydream Believer",
+      "artist": "The Monkees",
+      "year": 1967,
+      "spotify": "0pSKGTCkvVzrQ5koBlVXdF",
+      "yearSource": "1967 per MusicBrainz, curator; MusicBrainz recording d29042b4-fd6f-4cf2-923e-e6d6a111a4f3 first released 1967; Wikidata Q2702943"
+    },
+    {
+      "id": "steppenwolf-born-to-be-wild",
+      "title": "Born to Be Wild",
+      "artist": "Steppenwolf",
+      "year": 1968,
+      "spotify": "63OFKbMaZSDZ4wtesuuq6f",
+      "yearSource": "1968 per MusicBrainz, Wikidata, curator; MusicBrainz recording 42d57332-5798-4171-83ce-c9c5ce759c3b first released 1968-01-29; Wikidata Q893936 published 1968-01-01"
+    },
+    {
+      "id": "simon-and-garfunkel-mrs-robinson",
+      "title": "Mrs. Robinson",
+      "artist": "Simon & Garfunkel",
+      "year": 1968,
+      "spotify": "6iKSKHgjyeDhD8iisd4PLL",
+      "yearSource": "1968 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6b12d4b5-9e67-4152-af20-8bf1ef3e003a first released 1968; Wikidata Q1281320 published 1968-04-01"
+    },
+    {
+      "id": "neil-diamond-sweet-caroline",
+      "title": "Sweet Caroline",
+      "artist": "Neil Diamond",
+      "year": 1969,
+      "spotify": "62AuGbAkt8Ox2IrFFb8GKV",
+      "yearSource": "1969 per MusicBrainz, Wikidata, curator; MusicBrainz recording 78ea7ea5-a451-4efe-b1fe-840f0697a419 first released 1969; Wikidata Q3115187 published 1969-05-28"
+    },
+    {
+      "id": "david-bowie-space-oddity",
+      "title": "Space Oddity",
+      "artist": "David Bowie",
+      "year": 1969,
+      "spotify": "0JomR2dZMCkgOPlA7xOWZc",
+      "yearSource": "1969 per MusicBrainz, Wikidata, curator; MusicBrainz recording 84649f3b-6da6-4da6-8e33-a7a990b69516 first released 1969-11-04; Wikidata Q581952 published 1969-07-11"
+    },
+    {
+      "id": "simon-and-garfunkel-bridge-over-troubled-water",
+      "title": "Bridge over Troubled Water",
+      "artist": "Simon & Garfunkel",
+      "year": 1970,
+      "spotify": "6l8EbYRtQMgKOyc1gcDHF9",
+      "yearSource": "1970 per MusicBrainz, Wikidata, curator; MusicBrainz recording 77b7c12c-a160-4d5e-b367-adbb25f701bd first released 1970; Wikidata Q655502 published 1970-01-26"
+    },
+    {
+      "id": "elton-john-your-song",
+      "title": "Your Song",
+      "artist": "Elton John",
+      "year": 1970,
+      "spotify": "7gCeodIXjhCLDWC5H1LOmT",
+      "yearSource": "1970 per MusicBrainz, Wikidata, curator; MusicBrainz recording 60572fab-c835-4733-aa5a-2864c318c9c8 first released 1970-07-22; Wikidata Q838829 published 1970-01-01"
+    },
+    {
+      "id": "led-zeppelin-stairway-to-heaven",
+      "title": "Stairway to Heaven",
+      "artist": "Led Zeppelin",
+      "year": 1971,
+      "spotify": "7rltssh7c2cx6ztmftjiZ2",
+      "yearSource": "1971 per MusicBrainz, Wikidata, curator; MusicBrainz recording ccd80198-92de-4da1-a477-10b487838e6d first released 1971-07; Wikidata Q192023 published 1971-11-08"
+    },
+    {
+      "id": "john-denver-take-me-home-country-roads",
+      "title": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "year": 1971,
+      "spotify": "1QbOvACeYanja5pbnJbAmk",
+      "yearSource": "1971 per MusicBrainz, Wikidata, curator; MusicBrainz recording 42d7e6e9-eda0-4580-ae9b-6fa3544c6693 first released 1971; Wikidata Q705473 published 1971-01-01"
+    },
+    {
+      "id": "al-green-let-s-stay-together",
+      "title": "Let's Stay Together",
+      "artist": "Al Green",
+      "year": 1971,
+      "spotify": "7Ju7qPVxsEzlV5EAKiC5AV",
+      "yearSource": "1971 per MusicBrainz, Wikidata, curator; MusicBrainz recording b3384c19-483c-49ae-94d8-ec00ab56a25b first released 1971-11; Wikidata Q1129496 published 1971-11-01"
+    },
+    {
+      "id": "stevie-wonder-superstition",
+      "title": "Superstition",
+      "artist": "Stevie Wonder",
+      "year": 1972,
+      "spotify": "394kKjQxeLZP6VlytQSkhm",
+      "yearSource": "1972 per MusicBrainz, Wikidata, curator; MusicBrainz recording 23ff17be-769c-4535-97b8-cb4d2ddfbf4f first released 1972; Wikidata Q727067 published 1972-11-01"
+    },
+    {
+      "id": "bill-withers-lean-on-me",
+      "title": "Lean on Me",
+      "artist": "Bill Withers",
+      "year": 1972,
+      "spotify": "5zCJvrT3C7cIfHsR5iG95l",
+      "yearSource": "1972 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6f989527-9fa9-41cd-b338-7704b949c8ee first released 1972; Wikidata Q1423445 published 1972-04-21"
+    },
+    {
+      "id": "billy-joel-piano-man",
+      "title": "Piano Man",
+      "artist": "Billy Joel",
+      "year": 1973,
+      "spotify": "78WVLOP9pN0G3gRLFy1rAa",
+      "yearSource": "1973 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6e6101cc-4884-4cdd-9b99-9d82c4f67458 first released 1973; Wikidata Q1646081 published 1973-01-01"
+    },
+    {
+      "id": "aerosmith-dream-on",
+      "title": "Dream On",
+      "artist": "Aerosmith",
+      "year": 1973,
+      "spotify": "2xsrTu2UGRRVhN5Rqwv8s5",
+      "yearSource": "1973 per MusicBrainz, Wikidata, curator; MusicBrainz recording e135871f-0fed-4683-90e3-ebbe435fbe4e first released 1973-01-05; Wikidata Q686850 published 1973-06-27"
+    },
+    {
+      "id": "abba-waterloo",
+      "title": "Waterloo",
+      "artist": "ABBA",
+      "year": 1974,
+      "spotify": "2vMQmBmcmFsdLQQgXl3PtE",
+      "yearSource": "1974 per MusicBrainz, Wikidata, curator; MusicBrainz recording bfdcfb41-167c-4f5b-b163-bde83bbf69ac first released 1974-03-04; Wikidata Q32503 published 1974-01-01"
+    },
+    {
+      "id": "abba-mamma-mia",
+      "title": "Mamma Mia",
+      "artist": "ABBA",
+      "year": 1975,
+      "spotify": "1gicTziGenRQeCnR063Lsn",
+      "yearSource": "1975 per MusicBrainz, Wikidata, curator; MusicBrainz recording bcde0ba8-b5f0-4272-85a4-f1b02a8e6781 first released 1975; Wikidata Q1131308 published 1975-01-01"
+    },
+    {
+      "id": "pink-floyd-wish-you-were-here",
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "year": 1975,
+      "spotify": "1HzDhHApjdjXPLHF6GGYhu",
+      "yearSource": "1975 per MusicBrainz, Wikidata, curator; MusicBrainz recording feecff58-8ee2-4a7f-ac23-dc8ce7925286 first released 1975-09-12; Wikidata Q200872 published 1975-09-12"
+    },
+    {
+      "id": "abba-dancing-queen",
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "year": 1976,
+      "spotify": "4vSuothg7NLVAeKNY3oSw4",
+      "yearSource": "1976 per MusicBrainz, Wikidata, curator; MusicBrainz recording a502f559-f70c-4e0d-a5e5-e0cc319d0bd7 first released 1976-08-15; Wikidata Q870786 published 1976-01-01"
+    },
+    {
+      "id": "eagles-hotel-california",
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "year": 1976,
+      "spotify": "1rh232CwAy3EDEWFJkwH88",
+      "yearSource": "1976 per MusicBrainz, Wikidata, curator; MusicBrainz recording 14126611-94fc-45df-9b2a-e6d3a98d2e46 first released 1976; Wikidata Q752172 published 1976-12-08"
+    },
+    {
+      "id": "bee-gees-stayin-alive",
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees",
+      "year": 1977,
+      "spotify": "2xSXw1EqGSAKc1e4TPaQvV",
+      "yearSource": "1977 per MusicBrainz, Wikidata, curator; MusicBrainz recording 46db8571-a7f8-4798-989c-65478e51f553 first released 1977; Wikidata Q1352181 published 1977-12-13"
+    },
+    {
+      "id": "fleetwood-mac-dreams",
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "year": 1977,
+      "spotify": "1lbXEepatjRVjoG8pZMtdp",
+      "yearSource": "1977 per MusicBrainz, Wikidata, curator; MusicBrainz recording 60a91596-6ace-4de5-be41-30db028e4196 first released 1977; Wikidata Q2311707 published 1977-01-01"
+    },
+    {
+      "id": "david-bowie-heroes",
+      "title": "\"Heroes\"",
+      "artist": "David Bowie",
+      "year": 1977,
+      "spotify": "0MUMW48zAg8AJlyA7tu2Vo",
+      "yearSource": "1977 per MusicBrainz, Wikidata, curator; MusicBrainz recording 722190f8-f718-482f-a8bc-a8d479426a30 first released 1977-10-14; Wikidata Q595352 published 1977-10-14"
+    },
+    {
+      "id": "chic-le-freak",
+      "title": "Le Freak",
+      "artist": "Chic",
+      "year": 1978,
+      "spotify": "7z3aH1QV2zwMKXxShBNOGe",
+      "yearSource": "1978 per MusicBrainz, Wikidata, curator; MusicBrainz recording 9ce90b67-8ac5-472a-a97f-2291ab43bf74 first released 1978; Wikidata Q1671090 published 1978-07-10"
+    },
+    {
+      "id": "earth-wind-and-fire-september",
+      "title": "September",
+      "artist": "Earth, Wind & Fire",
+      "year": 1978,
+      "spotify": "3kXoKlD84c6OmIcOLfrfEs",
+      "yearSource": "1978 per MusicBrainz, Wikidata, curator; MusicBrainz recording 661d35c3-6ade-4367-af96-6c2898149906 first released 1978-11; Wikidata Q3075151 published 1978-01-01"
+    },
+    {
+      "id": "village-people-y-m-c-a",
+      "title": "Y.M.C.A.",
+      "artist": "Village People",
+      "year": 1978,
+      "spotify": "4YOJFyjqh8eAcbKFfv88mV",
+      "yearSource": "1978 per MusicBrainz, Wikidata, curator; MusicBrainz recording a4b6710f-43fc-41e5-8790-0afbbe9c3ffe first released 1978; Wikidata Q592696 published 1978-12-05"
+    },
+    {
+      "id": "ac-dc-highway-to-hell",
+      "title": "Highway to Hell",
+      "artist": "AC/DC",
+      "year": 1979,
+      "spotify": "2zYzyRzz6pRmhPzyfMEC8s",
+      "yearSource": "1979 per MusicBrainz, Wikidata, curator; MusicBrainz recording c71cfa1b-2b33-4f79-9910-fac27b3ffc77 first released 1979; Wikidata Q285929 published 1979-07-27"
+    },
+    {
+      "id": "the-clash-london-calling",
+      "title": "London Calling",
+      "artist": "The Clash",
+      "year": 1979,
+      "spotify": "5GwR7MlYmwwUuD4vR0TG3D",
+      "yearSource": "1979 per MusicBrainz, Wikidata, curator; MusicBrainz recording 8f7f788e-131e-406e-8276-84a0a9f04fa0 first released 1979-12-14; Wikidata Q19003 published 1979-12-14"
+    },
+    {
+      "id": "queen-another-one-bites-the-dust",
+      "title": "Another One Bites the Dust",
+      "artist": "Queen",
+      "year": 1980,
+      "spotify": "5vdp5UmvTsnMEMESIF2Ym7",
+      "yearSource": "1980 per MusicBrainz, Wikidata, curator; MusicBrainz recording d884d204-f531-4f11-a998-b61a813a9ac4 first released 1980; Wikidata Q568065 published 1980-08-22"
+    },
+    {
+      "id": "ac-dc-back-in-black",
+      "title": "Back in Black",
+      "artist": "AC/DC",
+      "year": 1980,
+      "spotify": "08mG3Y1vljYA6bvDt4Wqkj",
+      "yearSource": "1980 per MusicBrainz, Wikidata, curator; MusicBrainz recording 8ae11a2d-06b9-4a80-bc6d-eac07a4912b3 first released 1980; Wikidata Q155715 published 1980-07-25"
+    },
+    {
+      "id": "queen-and-david-bowie-under-pressure",
+      "title": "Under Pressure",
+      "artist": "Queen & David Bowie",
+      "year": 1981,
+      "spotify": "2fuCquhmrzHpu5xcA1ci9x",
+      "yearSource": "1981 per MusicBrainz, Wikidata, curator; MusicBrainz recording 32c7e292-14f1-4080-bddf-ef852e0a4c59 first released 1981-10; Wikidata Q836667 published 1981-01-01"
+    },
+    {
+      "id": "journey-don-t-stop-believin",
+      "title": "Don't Stop Believin'",
+      "artist": "Journey",
+      "year": 1981,
+      "spotify": "10rkwmPuURWRWe4gc7fcMV",
+      "yearSource": "1981 per MusicBrainz, Wikidata, curator; MusicBrainz recording 89d0957c-9715-49af-b6e3-dcccd70a50c2 first released 1981; Wikidata Q2307832 published 1981-12-01"
+    },
+    {
+      "id": "soft-cell-tainted-love",
+      "title": "Tainted Love",
+      "artist": "Soft Cell",
+      "year": 1981,
+      "spotify": "58E1XVmZTODC67YNjneuXM",
+      "yearSource": "1981 per MusicBrainz, Wikidata, curator; MusicBrainz recording ef4c6855-949e-4e22-b41e-8e0a2d372d5f first released 1981-07; Wikidata Q7676231 published 1981-07-18"
+    },
+    {
+      "id": "the-human-league-don-t-you-want-me",
+      "title": "Don't You Want Me",
+      "artist": "The Human League",
+      "year": 1981,
+      "spotify": "3BSZeV9jLMasXSSU3qLBzd",
+      "yearSource": "1981 per MusicBrainz, Wikidata, curator; MusicBrainz recording 4115a32f-fbed-4e59-8dc8-95f9b02c04ca first released 1981; Wikidata Q1242392 published 1981-11-27"
+    },
+    {
+      "id": "survivor-eye-of-the-tiger",
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "year": 1982,
+      "spotify": "28P5HAF0Kll9Xd9dX4qw7A",
+      "yearSource": "1982 per MusicBrainz, Wikidata, curator; MusicBrainz recording f5b01d93-637d-46c3-b264-a4309ba12a50 first released 1982; Wikidata Q576666 published 1982-06-08"
+    },
+    {
+      "id": "michael-jackson-billie-jean",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "year": 1982,
+      "spotify": "6ubVGK4Dvg60vwuLsI2925",
+      "yearSource": "1982 per MusicBrainz, Wikidata, curator; MusicBrainz recording eca2877f-8423-4639-8fe2-fa8c0060aa2f first released 1982; Wikidata Q193319 published 1982-01-01"
+    },
+    {
+      "id": "bonnie-tyler-total-eclipse-of-the-heart",
+      "title": "Total Eclipse of the Heart",
+      "artist": "Bonnie Tyler",
+      "year": 1983,
+      "spotify": "1VrfLrBviw9A6JzRoo3t2C",
+      "yearSource": "1983 per MusicBrainz, Wikidata, curator; MusicBrainz recording 75886acc-2091-4d44-bc9d-fc23c6e4c540 first released 1983; Wikidata Q138410 published 1983-01-01"
+    },
+    {
+      "id": "billy-joel-uptown-girl",
+      "title": "Uptown Girl",
+      "artist": "Billy Joel",
+      "year": 1983,
+      "spotify": "4Wl0E2btqhCJVmIQJYWgjE",
+      "yearSource": "1983 per MusicBrainz, Wikidata, curator; MusicBrainz recording 8d34bbdf-4232-4200-8d55-c65595a1eaae first released 1983; Wikidata Q1514030 published 1983-01-01"
+    },
+    {
+      "id": "madonna-like-a-virgin",
+      "title": "Like a Virgin",
+      "artist": "Madonna",
+      "year": 1984,
+      "spotify": "54JraZvvWSDySB7ur8TRE1",
+      "yearSource": "1984 per MusicBrainz, Wikidata, curator; MusicBrainz recording 9436c9cc-c96d-4296-aa63-1fcea5e91fa3 first released 1984-11-05; Wikidata Q250406 published 1984-11-12"
+    },
+    {
+      "id": "wham-wake-me-up-before-you-go-go",
+      "title": "Wake Me Up Before You Go-Go",
+      "artist": "Wham!",
+      "year": 1984,
+      "spotify": "5GQSzEllHhJkHUgf9ctW28",
+      "yearSource": "1984 per MusicBrainz, Wikidata, curator; MusicBrainz recording 80033c72-aa19-4ba8-9227-afb075fec46e first released 1984-07-21; Wikidata Q1490448 published 1984-01-01"
+    },
+    {
+      "id": "george-michael-careless-whisper",
+      "title": "Careless Whisper",
+      "artist": "George Michael",
+      "year": 1984,
+      "spotify": "6KsgCYcZKPcBRDNGhiZWRR",
+      "yearSource": "1984 per MusicBrainz, Wikidata, curator; MusicBrainz recording d0f7ce9c-6418-4f0a-81cd-365ab690d1b0 first released 1984; Wikidata Q651472 published 1984-01-01"
+    },
+    {
+      "id": "kate-bush-running-up-that-hill-a-deal-with-god",
+      "title": "Running Up That Hill (A Deal With God)",
+      "artist": "Kate Bush",
+      "year": 1985,
+      "spotify": "1PtQJZVZIdWIYdARpZRDFO",
+      "yearSource": "1985 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6029d549-5858-4936-9156-b90770d2ae92 first released 1985-07-30; Wikidata Q56043480 published 1985-08-05"
+    },
+    {
+      "id": "bon-jovi-livin-on-a-prayer",
+      "title": "Livin' on a Prayer",
+      "artist": "Bon Jovi",
+      "year": 1986,
+      "spotify": "37ZJ0p5Jm13JPevGcx4SkF",
+      "yearSource": "1986 per MusicBrainz, Wikidata, curator; MusicBrainz recording c7e5ae79-b20b-46ab-89b4-63612ac3206f first released 1986-08-10; Wikidata Q1894466 published 1986-01-01"
+    },
+    {
+      "id": "europe-the-final-countdown",
+      "title": "The Final Countdown",
+      "artist": "Europe",
+      "year": 1986,
+      "spotify": "498SE5YbgSuUgXKKe7BaA5",
+      "yearSource": "1986 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6530e157-6bd9-42f5-b685-3a83b8afe391 first released 1986-02-14; Wikidata Q198713 published 1986-05-26"
+    },
+    {
+      "id": "rick-astley-never-gonna-give-you-up",
+      "title": "Never Gonna Give You Up",
+      "artist": "Rick Astley",
+      "year": 1987,
+      "spotify": "6bnZlZvEmocCLdp0622Idi",
+      "yearSource": "1987 per MusicBrainz, Wikidata, curator; MusicBrainz recording 8f3471b5-7e6a-48da-86a9-c1c07a0f47ae first released 1987-07-27; Wikidata Q57 published 1987-01-01"
+    },
+    {
+      "id": "whitney-houston-i-wanna-dance-with-somebody-who-loves-me",
+      "title": "I Wanna Dance with Somebody (Who Loves Me)",
+      "artist": "Whitney Houston",
+      "year": 1987,
+      "spotify": "2tUBqZG2AbRi7Q0BIrVrEj",
+      "yearSource": "1987 per MusicBrainz, Wikidata, curator; MusicBrainz recording fbcf42bd-e0be-4bf9-98d6-8bb53070af70 first released 1987; Wikidata Q1458883 published 1987-02-03"
+    },
+    {
+      "id": "guns-n-roses-sweet-child-o-mine",
+      "title": "Sweet Child o' Mine",
+      "artist": "Guns N' Roses",
+      "year": 1987,
+      "spotify": "50qma2LfxTfAILyNlZEnpP",
+      "yearSource": "1987 per MusicBrainz, Wikidata, curator; MusicBrainz recording 91bfd75c-bc21-47a7-98c3-cb173a5f88f8 first released 1987-07-21; Wikidata Q835013 published 1987-01-01"
+    },
+    {
+      "id": "george-michael-faith",
+      "title": "Faith",
+      "artist": "George Michael",
+      "year": 1987,
+      "spotify": "59eAcAyhYSLi5GKFrgHJzG",
+      "yearSource": "1987 per MusicBrainz, Wikidata, curator; MusicBrainz recording a88ff43c-464c-4b21-b644-0ad319aecf60 first released 1987; Wikidata Q568555 published 1987-11-02"
+    },
+    {
+      "id": "tracy-chapman-fast-car",
+      "title": "Fast Car",
+      "artist": "Tracy Chapman",
+      "year": 1988,
+      "spotify": "2M9ro2krNb7nr7HSprkEgo",
+      "yearSource": "1988 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0da15319-2375-4f61-b208-bb504c95da64 first released 1988; Wikidata Q587614 published 1988-04-01"
+    },
+    {
+      "id": "bobby-mcferrin-don-t-worry-be-happy",
+      "title": "Don't Worry, Be Happy",
+      "artist": "Bobby McFerrin",
+      "year": 1988,
+      "spotify": "4hObp5bmIJ3PP3cKA9K9GY",
+      "yearSource": "1988 per MusicBrainz, Wikidata, curator; MusicBrainz recording b4776089-9b89-413e-83b8-06e3eb0b878d first released 1988; Wikidata Q586931 published 1988-01-01"
+    },
+    {
+      "id": "madonna-vogue",
+      "title": "Vogue",
+      "artist": "Madonna",
+      "year": 1990,
+      "spotify": "4ANQXyYt7pDRjatovvNAPv",
+      "yearSource": "1990 per MusicBrainz, Wikidata, curator; MusicBrainz recording 5a1e44ef-37d6-45fb-a39d-60fe1caf2e85 first released 1990; Wikidata Q1128775 published 1990-01-01"
+    },
+    {
+      "id": "sinead-o-connor-nothing-compares-2-u",
+      "title": "Nothing Compares 2 U",
+      "artist": "Sinéad O'Connor",
+      "year": 1990,
+      "spotify": "5GHY1DFWKz3Prg2V0Iodqo",
+      "yearSource": "1990 per MusicBrainz, Wikidata, curator; MusicBrainz recording cfa03e25-2700-490c-b087-9bc8feec5cb5 first released 1990; Wikidata Q678516 published 1990-01-08"
+    },
+    {
+      "id": "mc-hammer-u-can-t-touch-this",
+      "title": "U Can't Touch This",
+      "artist": "MC Hammer",
+      "year": 1990,
+      "spotify": "1evfVtHkJIJdZezzgvAvNX",
+      "yearSource": "1990 per MusicBrainz, Wikidata, curator; MusicBrainz recording 162a2680-ca5e-47a4-af1b-543d91a47d95 first released 1990; Wikidata Q597783 published 1990-01-13"
+    },
+    {
+      "id": "r-e-m-losing-my-religion",
+      "title": "Losing My Religion",
+      "artist": "R.E.M.",
+      "year": 1991,
+      "spotify": "6bCPryuQjsts5cEybA3Nb5",
+      "yearSource": "1991 per Wikidata, curator; MusicBrainz recording 972128c4-98b2-4c48-bfed-897efb1c52f0 first released 1992; Wikidata Q901333 published 1991-02-19"
+    },
+    {
+      "id": "michael-jackson-black-or-white",
+      "title": "Black or White",
+      "artist": "Michael Jackson",
+      "year": 1991,
+      "spotify": "4nid4cxdHtuRu5vY87MIBI",
+      "yearSource": "1991 per MusicBrainz, Wikidata, curator; MusicBrainz recording aea90e1a-1ab9-44a5-996f-b470c52f4a4e first released 1991; Wikidata Q214113 published 1991-01-01"
+    },
+    {
+      "id": "red-hot-chili-peppers-under-the-bridge",
+      "title": "Under the Bridge",
+      "artist": "Red Hot Chili Peppers",
+      "year": 1991,
+      "spotify": "5PclxRY6shIQzSKxxbdZso",
+      "yearSource": "1991 per MusicBrainz, Wikidata, curator; MusicBrainz recording 10d1062a-7275-458f-ad0d-906eeaa22c57 first released 1991-09-24; Wikidata Q329396 published 1991-09-24"
+    },
+    {
+      "id": "the-cranberries-zombie",
+      "title": "Zombie",
+      "artist": "The Cranberries",
+      "year": 1994,
+      "spotify": "7EZC6E7UjZe63f1jRmkWxt",
+      "yearSource": "1994 per MusicBrainz, Wikidata, curator; MusicBrainz recording a65e5a50-76e0-4442-afb9-b15b78f4762d first released 1994; Wikidata Q169298 published 1994-09-19"
+    },
+    {
+      "id": "tlc-waterfalls",
+      "title": "Waterfalls",
+      "artist": "TLC",
+      "year": 1994,
+      "spotify": "4wJ8ohShAABTiQoEukLeKO",
+      "yearSource": "1994 per MusicBrainz, decided: first released on the album CrazySexyCool in November 1994, before the 1995 single; MusicBrainz recording 84643916-a2a6-4bbb-9ceb-80851c84143b first released 1994-11-15; Wikidata Q1121052 published 1995-05-29"
+    },
+    {
+      "id": "no-doubt-don-t-speak",
+      "title": "Don't Speak",
+      "artist": "No Doubt",
+      "year": 1995,
+      "spotify": "6urCAbunOQI4bLhmGpX7iS",
+      "yearSource": "1995 per MusicBrainz, curator; MusicBrainz recording 75f82744-5d4d-417c-b276-37dc4c17a98d first released 1995-10-10; Wikidata Q908516 published 1996-04-15"
+    },
+    {
+      "id": "spice-girls-wannabe",
+      "title": "Wannabe",
+      "artist": "Spice Girls",
+      "year": 1996,
+      "spotify": "6kvOKYaUPPor2O53DqRFLi",
+      "yearSource": "1996 per MusicBrainz, Wikidata, curator; MusicBrainz recording 1c190731-360d-4773-b1d7-31aefbbe1ee4 first released 1996; Wikidata Q418833 published 1996-01-01"
+    },
+    {
+      "id": "aqua-barbie-girl",
+      "title": "Barbie Girl",
+      "artist": "Aqua",
+      "year": 1997,
+      "spotify": "6qPWmXOXPnVB5lxH7EScHB",
+      "yearSource": "1997 per MusicBrainz, Wikidata, curator; MusicBrainz recording fb5e879f-7ae5-41fb-9db1-f19ad23cabf0 first released 1997; Wikidata Q790315 published 1997-06-01"
+    },
+    {
+      "id": "the-verve-bitter-sweet-symphony",
+      "title": "Bitter Sweet Symphony",
+      "artist": "The Verve",
+      "year": 1997,
+      "spotify": "1oWcRPzA567mZhbVfUOWw5",
+      "yearSource": "1997 per MusicBrainz, Wikidata, curator; MusicBrainz recording 533448fe-84fc-467b-a558-ee82f3e9a833 first released 1997; Wikidata Q1338452 published 1997-01-01"
+    },
+    {
+      "id": "celine-dion-my-heart-will-go-on",
+      "title": "My Heart Will Go On",
+      "artist": "Celine Dion",
+      "year": 1997,
+      "spotify": "6e7N7cQ8MuPtu3FweRQYJz",
+      "yearSource": "1997 per Wikidata, curator; MusicBrainz recording 0bd43a7b-6e91-448f-8deb-2a46d9a62c21 first released 1996; Wikidata Q155577 published 1997-12-08"
+    },
+    {
+      "id": "natalie-imbruglia-torn",
+      "title": "Torn",
+      "artist": "Natalie Imbruglia",
+      "year": 1997,
+      "spotify": "0KDaN0HL3TcJVTbXlQCEsS",
+      "yearSource": "1997 per MusicBrainz, curator; MusicBrainz recording 95b471ad-50cd-49d4-9f23-2735c7dc3fe5 first released 1997-10-24"
+    },
+    {
+      "id": "blur-song-2",
+      "title": "Song 2",
+      "artist": "Blur",
+      "year": 1997,
+      "spotify": "3GfOAdcoc3X5GPiiXmpBjK",
+      "yearSource": "1997 per MusicBrainz, Wikidata, curator; MusicBrainz recording b39b7227-c271-4ab8-912b-cb1fe2fc0e5e first released 1997-01-29; Wikidata Q85357 published 1997-04-07"
+    },
+    {
+      "id": "backstreet-boys-everybody-backstreet-s-back",
+      "title": "Everybody (Backstreet's Back)",
+      "artist": "Backstreet Boys",
+      "year": 1997,
+      "spotify": "1di1BEgJYzPvXUuinsYJGP",
+      "yearSource": "1997 per MusicBrainz, Wikidata, curator; MusicBrainz recording 2309e074-1d6b-4876-94d7-422b37fd91ff first released 1997; Wikidata Q2302917 published 1997-07-14"
+    },
+    {
+      "id": "britney-spears-baby-one-more-time",
+      "title": "...Baby One More Time",
+      "artist": "Britney Spears",
+      "year": 1998,
+      "spotify": "52SrRaRC2SlJ2dno1flkg2",
+      "yearSource": "1998 per MusicBrainz, Wikidata, curator; MusicBrainz recording 9aa77fa3-1a7d-4ff9-a5ce-8c3dc072fa52 first released 1998-09; Wikidata Q155016 published 1998-10-23"
+    },
+    {
+      "id": "cher-believe",
+      "title": "Believe",
+      "artist": "Cher",
+      "year": 1998,
+      "spotify": "6MiNZJ178L6ypTnBt2G4BJ",
+      "yearSource": "1998 per MusicBrainz, curator; MusicBrainz recording f536d1aa-0f29-401f-a856-3aaa7db33fc4 first released 1998"
+    },
+    {
+      "id": "eiffel-65-blue-da-ba-dee",
+      "title": "Blue (Da Ba Dee)",
+      "artist": "Eiffel 65",
+      "year": 1998,
+      "spotify": "7lMIJ4EFWRVoAIPDpeGyM3",
+      "yearSource": "1998 per Wikidata, curator; MusicBrainz recording df05eccf-9d26-4ccd-ae94-1728fb00ff09 first released 1999; Wikidata Q696600 published 1998-10-07"
+    },
+    {
+      "id": "tlc-no-scrubs",
+      "title": "No Scrubs",
+      "artist": "TLC",
+      "year": 1999,
+      "spotify": "3NpsJc5SOINskuK3z08Q9C",
+      "yearSource": "1999 per MusicBrainz, Wikidata, curator; MusicBrainz recording 91822c08-7f6f-4542-8987-bc0105444ded first released 1999; Wikidata Q2304745 published 1999-01-01"
+    },
+    {
+      "id": "ricky-martin-livin-la-vida-loca",
+      "title": "Livin' la Vida Loca",
+      "artist": "Ricky Martin",
+      "year": 1999,
+      "spotify": "0Ph6L4l8dYUuXFmb71Ajnd",
+      "yearSource": "1999 per MusicBrainz, Wikidata, curator; MusicBrainz recording 871d601d-136c-463f-a3dd-4e1a035c94ad first released 1999; Wikidata Q2604345 published 1999-03-23"
+    },
+    {
+      "id": "lou-bega-mambo-no-5-a-little-bit-of",
+      "title": "Mambo No. 5 (A Little Bit of...)",
+      "artist": "Lou Bega",
+      "year": 1999,
+      "spotify": "3l8WwsQTLPysuRph7WIRYq",
+      "yearSource": "1999 per MusicBrainz, Wikidata, curator; MusicBrainz recording f7669ae2-53b6-49b8-bb48-d5bba60a3a96 first released 1999-12-11; Wikidata Q47516291 published 1999-01-01"
+    },
+    {
+      "id": "britney-spears-oops-i-did-it-again",
+      "title": "Oops!... I Did It Again",
+      "artist": "Britney Spears",
+      "year": 2000,
+      "spotify": "1vuvo1kHmgt9IKXGPcBRfI",
+      "yearSource": "2000 per MusicBrainz, curator; MusicBrainz recording c4e16d18-b0c9-406b-af94-334d4f1d8d0e first released 2000"
+    },
+    {
+      "id": "u2-beautiful-day",
+      "title": "Beautiful Day",
+      "artist": "U2",
+      "year": 2000,
+      "spotify": "1VuBmEauSZywQVtqbxNqka",
+      "yearSource": "2000 per MusicBrainz, curator; MusicBrainz recording 71d9a76f-aa04-4bbc-b3ad-5be624b7e51c first released 2000"
+    },
+    {
+      "id": "shaggy-it-wasn-t-me",
+      "title": "It Wasn't Me",
+      "artist": "Shaggy",
+      "year": 2000,
+      "spotify": "1jYLxHGMyi3dpUSVeNREYT",
+      "yearSource": "2000 per MusicBrainz, Wikidata, curator; MusicBrainz recording 548287a9-eaf4-4207-928e-1888679dfb17 first released 2000; Wikidata Q2295592 published 2000-09-11"
+    },
+    {
+      "id": "kylie-minogue-can-t-get-you-out-of-my-head",
+      "title": "Can't Get You Out of My Head",
+      "artist": "Kylie Minogue",
+      "year": 2001,
+      "spotify": "7tFW27nkp7HvYwLiShMvC8",
+      "yearSource": "2001 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0e3fa85f-d573-45bb-8bc3-9bc13ae4de4f first released 2001; Wikidata Q155029 published 2001-09-08"
+    },
+    {
+      "id": "sophie-ellis-bextor-murder-on-the-dancefloor",
+      "title": "Murder on the Dancefloor",
+      "artist": "Sophie Ellis-Bextor",
+      "year": 2001,
+      "spotify": "11kf1wFt5jEh0FclpfxQLm",
+      "yearSource": "2001 per MusicBrainz, Wikidata, curator; MusicBrainz recording f3269c13-ca32-4115-bfab-5dc6082ed9e0 first released 2001-08-27; Wikidata Q953740 published 2001-12-03"
+    },
+    {
+      "id": "eminem-lose-yourself",
+      "title": "Lose Yourself",
+      "artist": "Eminem",
+      "year": 2002,
+      "spotify": "6GkTKjv1XbFVdI2D8vvDPu",
+      "yearSource": "2002 per MusicBrainz, Wikidata, curator; MusicBrainz recording cf76fae2-4169-47e7-8665-06b2f976c979 first released 2002; Wikidata Q957616 published 2002-10-28"
+    },
+    {
+      "id": "avril-lavigne-complicated",
+      "title": "Complicated",
+      "artist": "Avril Lavigne",
+      "year": 2002,
+      "spotify": "05FMro6ozaZx27bNVME9qM",
+      "yearSource": "2002 per MusicBrainz, Wikidata, curator; MusicBrainz recording 9d9f9d14-2363-483d-b976-51568049ea6a first released 2002; Wikidata Q543362 published 2002-05-14"
+    },
+    {
+      "id": "outkast-hey-ya",
+      "title": "Hey Ya!",
+      "artist": "Outkast",
+      "year": 2003,
+      "spotify": "2R9U8R4ZcOoDWg3jjHjQLr",
+      "yearSource": "2003 per MusicBrainz, Wikidata, curator; MusicBrainz recording 7287aff2-f103-4602-b7c7-e96314e53461 first released 2003; Wikidata Q281085 published 2003-08-25"
+    },
+    {
+      "id": "the-white-stripes-seven-nation-army",
+      "title": "Seven Nation Army",
+      "artist": "The White Stripes",
+      "year": 2003,
+      "spotify": "3dPQuX8Gs42Y7b454ybpMR",
+      "yearSource": "2003 per MusicBrainz, Wikidata, curator; MusicBrainz recording d6a88304-87b7-4392-95a9-30b6b5b15d86 first released 2003; Wikidata Q1420378 published 2003-03-07"
+    },
+    {
+      "id": "50-cent-in-da-club",
+      "title": "In da Club",
+      "artist": "50 Cent",
+      "year": 2003,
+      "spotify": "7iL6o9tox1zgHpKUfh9vuC",
+      "yearSource": "2003 per Wikidata, curator; MusicBrainz recording e094af7b-77bc-4581-a9c6-a207b0cd5fe3 first released 2002; Wikidata Q673947 published 2003-01-07"
+    },
+    {
+      "id": "green-day-boulevard-of-broken-dreams",
+      "title": "Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "year": 2004,
+      "spotify": "0U87auHx1iZTEFcq9KVdmO",
+      "yearSource": "2004 per MusicBrainz, Wikidata, curator; MusicBrainz recording 14cb042c-609b-4c88-9de3-87363a01615e first released 2004; Wikidata Q1641812 published 2004-11-29"
+    },
+    {
+      "id": "gnarls-barkley-crazy",
+      "title": "Crazy",
+      "artist": "Gnarls Barkley",
+      "year": 2006,
+      "spotify": "6o1l9I0faXJN2iqulHrdCQ",
+      "yearSource": "2006 per MusicBrainz, Wikidata, curator; MusicBrainz recording 887a5d12-f9fd-499b-8424-61f28f00b393 first released 2006; Wikidata Q2083222 published 2006-03-13"
+    },
+    {
+      "id": "amy-winehouse-rehab",
+      "title": "Rehab",
+      "artist": "Amy Winehouse",
+      "year": 2006,
+      "spotify": "1L5tZi0izXsi5Kk5OJf4W0",
+      "yearSource": "2006 per MusicBrainz, Wikidata, curator; MusicBrainz recording 661e52e0-69c2-4b4b-8d90-629627c9e23c first released 2006-10; Wikidata Q257517 published 2006-10-23"
+    },
+    {
+      "id": "justin-timberlake-sexyback",
+      "title": "SexyBack",
+      "artist": "Justin Timberlake",
+      "year": 2006,
+      "spotify": "0O45fw2L5vsWpdsOdXwNAR",
+      "yearSource": "2006 per MusicBrainz, Wikidata, curator; MusicBrainz recording a7c551fb-f3f7-4697-b0ad-c98c66c94a03 first released 2006; Wikidata Q928089 published 2006-08-28"
+    },
+    {
+      "id": "snow-patrol-chasing-cars",
+      "title": "Chasing Cars",
+      "artist": "Snow Patrol",
+      "year": 2006,
+      "spotify": "5GuZz08qie5efPtqsQFsdT",
+      "yearSource": "2006 per MusicBrainz, Wikidata, curator; MusicBrainz recording 313c05dd-cb16-4935-9707-ff37c7c44ec8 first released 2006; Wikidata Q1068050 published 2006-07-24"
+    },
+    {
+      "id": "rihanna-umbrella",
+      "title": "Umbrella",
+      "artist": "Rihanna",
+      "year": 2007,
+      "spotify": "49FYlytm3dAAraYgpoJZux",
+      "yearSource": "2007 per MusicBrainz, Wikidata, curator; MusicBrainz recording cfa55e1a-e277-48e8-ba3e-4a3731893c81 first released 2007; Wikidata Q155447 published 2007-03-29"
+    },
+    {
+      "id": "coldplay-viva-la-vida",
+      "title": "Viva la Vida",
+      "artist": "Coldplay",
+      "year": 2008,
+      "spotify": "1mea3bSkSGXuIRvnydlB5b",
+      "yearSource": "2008 per MusicBrainz, Wikidata, curator; MusicBrainz recording 2359d8b9-3543-4511-9485-2494e41ca321 first released 2008; Wikidata Q158740 published 2008-06-12"
+    },
+    {
+      "id": "lady-gaga-poker-face",
+      "title": "Poker Face",
+      "artist": "Lady Gaga",
+      "year": 2008,
+      "spotify": "5R8dQOPq8haW94K7mgERlO",
+      "yearSource": "2008 per MusicBrainz, Wikidata, curator; MusicBrainz recording ce3a5a96-e755-4742-9f20-2578600daa4c first released 2008-08-19; Wikidata Q153029 published 2008-01-01"
+    },
+    {
+      "id": "beyonce-single-ladies-put-a-ring-on-it",
+      "title": "Single Ladies (Put a Ring on It)",
+      "artist": "Beyoncé",
+      "year": 2008,
+      "spotify": "3qsAFYHFcmQV0H4pKjbbsS",
+      "yearSource": "2008 per MusicBrainz, Wikidata, curator; MusicBrainz recording 67dc066b-d84e-444c-b250-82917db7281e first released 2008-10-08; Wikidata Q147409 published 2008-01-01"
+    },
+    {
+      "id": "kings-of-leon-use-somebody",
+      "title": "Use Somebody",
+      "artist": "Kings of Leon",
+      "year": 2008,
+      "spotify": "2TYC9SaRhYypUQzB1ZVTG2",
+      "yearSource": "2008 per MusicBrainz, Wikidata, curator; MusicBrainz recording 787d77e9-dac1-4ae3-a5f4-0ebba532f362 first released 2008-08-26; Wikidata Q2452405 published 2008-01-01"
+    },
+    {
+      "id": "katy-perry-hot-n-cold",
+      "title": "Hot n Cold",
+      "artist": "Katy Perry",
+      "year": 2008,
+      "spotify": "1y4eb6hmAvsqlDOl3fx9kk",
+      "yearSource": "2008 per MusicBrainz, Wikidata, curator; MusicBrainz recording 82214173-a7e5-4abc-938e-03031d9241b3 first released 2008-06-17; Wikidata Q844214 published 2008-09-09"
+    },
+    {
+      "id": "lady-gaga-bad-romance",
+      "title": "Bad Romance",
+      "artist": "Lady Gaga",
+      "year": 2009,
+      "spotify": "0kv8hQMkkfBlJxHTBIUvhP",
+      "yearSource": "2009 per MusicBrainz, Wikidata, curator; MusicBrainz recording 43e6f44b-7279-48bb-ac4e-c02075f218ae first released 2009-10; Wikidata Q153064 published 2009-10-25"
+    },
+    {
+      "id": "adele-rolling-in-the-deep",
+      "title": "Rolling in the Deep",
+      "artist": "Adele",
+      "year": 2010,
+      "spotify": "4OSBTYWVwsQhGLF9NHvIbR",
+      "yearSource": "2010 per MusicBrainz, Wikidata, curator; MusicBrainz recording 1a13c710-4b7e-4701-8968-cd61f2e58110 first released 2010-10-21; Wikidata Q170165 published 2010-11-29"
+    },
+    {
+      "id": "david-guetta-titanium",
+      "title": "Titanium",
+      "artist": "David Guetta",
+      "year": 2011,
+      "spotify": "4OQfIweaFWNTT5NkJ04txq",
+      "yearSource": "2011 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0069c0f7-9274-4b4b-a10e-110b90a4bcc0 first released 2011-08-24; Wikidata Q535566 published 2011-12-09"
+    },
+    {
+      "id": "lmfao-party-rock-anthem",
+      "title": "Party Rock Anthem",
+      "artist": "LMFAO",
+      "year": 2011,
+      "spotify": "0IkKz2J93C94Ei4BvDop7P",
+      "yearSource": "2011 per MusicBrainz, curator; MusicBrainz recording 71a3ed02-8206-4c10-95fc-bd03e73ed9fd first released 2011; Wikidata Q672515 published 2010-12-16"
+    },
+    {
+      "id": "carly-rae-jepsen-call-me-maybe",
+      "title": "Call Me Maybe",
+      "artist": "Carly Rae Jepsen",
+      "year": 2011,
+      "spotify": "0m6Xc4rxUdmEvBkVaAMrnp",
+      "yearSource": "2011 per MusicBrainz, Wikidata, curator; MusicBrainz recording cac5b2b9-5fda-4856-b71a-31c94bb5da9d first released 2011-09-20; Wikidata Q326835 published 2011-09-20"
+    },
+    {
+      "id": "psy-gangnam-style",
+      "title": "Gangnam Style",
+      "artist": "PSY",
+      "year": 2012,
+      "spotify": "03UrZgTINDqvnUMbbIMhql",
+      "yearSource": "2012 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0eb4db0b-73cf-4336-9af6-e0de4a2b3037 first released 2012; Wikidata Q890 published 2012-07-15"
+    },
+    {
+      "id": "imagine-dragons-radioactive",
+      "title": "Radioactive",
+      "artist": "Imagine Dragons",
+      "year": 2012,
+      "spotify": "62yJjFtgkhUrXktIoSjgP2",
+      "yearSource": "2012 per MusicBrainz, Wikidata, curator; MusicBrainz recording bd61eda3-eb77-4634-ba66-4a084f7f8455 first released 2012-02-14; Wikidata Q7281218 published 2012-10-29"
+    },
+    {
+      "id": "pharrell-williams-happy",
+      "title": "Happy",
+      "artist": "Pharrell Williams",
+      "year": 2013,
+      "spotify": "1j8tiOfpmZgrIfAyzFjWhg",
+      "yearSource": "2013 per MusicBrainz, Wikidata, curator; MusicBrainz recording a0569af8-dbdc-422d-86e5-c316f69d23e8 first released 2013; Wikidata Q15275920 published 2013-11-21"
+    },
+    {
+      "id": "avicii-wake-me-up",
+      "title": "Wake Me Up",
+      "artist": "Avicii",
+      "year": 2013,
+      "spotify": "3xNvgP5eZ49TIhcpCe28pu",
+      "yearSource": "2013 per MusicBrainz, Wikidata, curator; MusicBrainz recording f28f24e5-86dd-43a0-b970-0dd44b4bebe4 first released 2013; Wikidata Q13557314 published 2013-06-17"
+    },
+    {
+      "id": "onerepublic-counting-stars",
+      "title": "Counting Stars",
+      "artist": "OneRepublic",
+      "year": 2013,
+      "spotify": "1QzFhzIOW7CyRJLpmq5CM0",
+      "yearSource": "2013 per MusicBrainz, Wikidata, curator; MusicBrainz recording c44c2c98-7d65-4020-aafa-8907cdb43a26 first released 2013; Wikidata Q13422120 published 2013-06-14"
+    },
+    {
+      "id": "mark-ronson-uptown-funk",
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson",
+      "year": 2014,
+      "spotify": "4rmFRTmHa2bWUmMLIRVEXQ",
+      "yearSource": "2014 per MusicBrainz, Wikidata, curator; MusicBrainz recording 42eea081-f298-45d2-932d-5b8665c3f97e first released 2014; Wikidata Q18559542 published 2014-11-10"
+    },
+    {
+      "id": "taylor-swift-shake-it-off",
+      "title": "Shake It Off",
+      "artist": "Taylor Swift",
+      "year": 2014,
+      "spotify": "0cqRj7pUJDkTCEsJkx8snD",
+      "yearSource": "2014 per MusicBrainz, Wikidata, curator; MusicBrainz recording a7e36754-f6e9-49b8-b34e-c0d0b088f2bf first released 2014; Wikidata Q17544624 published 2014-08-19"
+    },
+    {
+      "id": "ed-sheeran-thinking-out-loud",
+      "title": "Thinking Out Loud",
+      "artist": "Ed Sheeran",
+      "year": 2014,
+      "spotify": "1Slwb6dOYkBlWal1PGtnNg",
+      "yearSource": "2014 per MusicBrainz, Wikidata, curator; MusicBrainz recording cb2cc207-8125-445c-9ef9-6ea44eee959a first released 2014-06-20; Wikidata Q17332468 published 2014-07-01"
+    },
+    {
+      "id": "sam-smith-stay-with-me",
+      "title": "Stay with Me",
+      "artist": "Sam Smith",
+      "year": 2014,
+      "spotify": "5Nm9ERjJZ5oyfXZTECKmRt",
+      "yearSource": "2014 per MusicBrainz, Wikidata, curator; MusicBrainz recording 2291a4a2-5b8b-4670-a938-81f6d4e6c54e first released 2014; Wikidata Q16326586 published 2014-04-11"
+    },
+    {
+      "id": "meghan-trainor-all-about-that-bass",
+      "title": "All About That Bass",
+      "artist": "Meghan Trainor",
+      "year": 2014,
+      "spotify": "5jE48hhRu8E6zBDPRSkEq7",
+      "yearSource": "2014 per MusicBrainz, Wikidata, curator; MusicBrainz recording 223fa895-a7f5-4804-a1f9-a61e8943b18d first released 2014; Wikidata Q17489280 published 2014-06-02"
+    },
+    {
+      "id": "adele-hello",
+      "title": "Hello",
+      "artist": "Adele",
+      "year": 2015,
+      "spotify": "62PaSfnXSMyLshYJrlTuL3",
+      "yearSource": "2015 per MusicBrainz, Wikidata, curator; MusicBrainz recording 0a8e8d55-4b83-4f8a-9732-fbb5ded9f344 first released 2015-10-23; Wikidata Q21172725 published 2015-10-23"
+    },
+    {
+      "id": "drake-hotline-bling",
+      "title": "Hotline Bling",
+      "artist": "Drake",
+      "year": 2015,
+      "spotify": "0wwPcA6wtMf6HUMpIRdeP7",
+      "yearSource": "2015 per MusicBrainz, Wikidata, curator; MusicBrainz recording e288e33a-5c40-4b9f-98f6-0062be760e4a first released 2015-07-31; Wikidata Q20992398 published 2015-07-31"
+    },
+    {
+      "id": "justin-bieber-sorry",
+      "title": "Sorry",
+      "artist": "Justin Bieber",
+      "year": 2015,
+      "spotify": "0JBq4P9Jpp37F1PteCgGL1",
+      "yearSource": "2015 per MusicBrainz, Wikidata, curator; MusicBrainz recording 5a3637a0-aa83-402c-b56e-e1f7304df316 first released 2015-10-23; Wikidata Q21198638 published 2015-10-23"
+    },
+    {
+      "id": "ed-sheeran-shape-of-you",
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "year": 2017,
+      "spotify": "4UEsbE0UNk8zSITVqpBv75",
+      "yearSource": "2017 per MusicBrainz, Wikidata, curator; MusicBrainz recording d7500dd6-b815-4299-88c6-3fbda358f1fc first released 2017-01-06; Wikidata Q28132505 published 2017-01-06"
+    },
+    {
+      "id": "luis-fonsi-despacito",
+      "title": "Despacito",
+      "artist": "Luis Fonsi",
+      "year": 2017,
+      "spotify": "5AgTL2WmiCvoObA8fpncKs",
+      "yearSource": "2017 per MusicBrainz, Wikidata, curator; MusicBrainz recording da5339d7-38a5-46c6-a4a8-e8fe3b6345b5 first released 2017; Wikidata Q28572509 published 2017-01-12"
+    },
+    {
+      "id": "lady-gaga-and-bradley-cooper-shallow",
+      "title": "Shallow",
+      "artist": "Lady Gaga & Bradley Cooper",
+      "year": 2018,
+      "spotify": "2VxeLyX666F8uXCJ0dZF8B",
+      "yearSource": "2018 per MusicBrainz, Wikidata, curator; MusicBrainz recording e8191687-56bf-4e69-860f-a898735ec268 first released 2018-09-27; Wikidata Q56770393 published 2018-09-27"
+    },
+    {
+      "id": "billie-eilish-bad-guy",
+      "title": "bad guy",
+      "artist": "Billie Eilish",
+      "year": 2019,
+      "spotify": "2Fxmhks0bxGSBdJ92vM42m",
+      "yearSource": "2019 per MusicBrainz, Wikidata, curator; MusicBrainz recording 694da04d-1ffc-435c-8b4b-59cc23ac8003 first released 2019-03-29; Wikidata Q62618893 published 2019-03-29"
+    },
+    {
+      "id": "the-weeknd-blinding-lights",
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "year": 2019,
+      "spotify": "0kPmcPPkjoyfLhUwHLWrk0",
+      "yearSource": "2019 per MusicBrainz, curator; MusicBrainz recording 1a67e215-a19e-40c9-9b12-732de134bf5f first released 2019-11-29"
+    },
+    {
+      "id": "dua-lipa-levitating",
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "year": 2020,
+      "spotify": "1dI77VhaLcQSgQLSnIs03D",
+      "yearSource": "2020 per MusicBrainz, Wikidata, curator; MusicBrainz recording 957df7c5-9c3a-4dbc-b139-f339f2378986 first released 2020-03-21; Wikidata Q90599924 published 2020-08-13"
+    },
+    {
+      "id": "bts-dynamite",
+      "title": "Dynamite",
+      "artist": "BTS",
+      "year": 2020,
+      "spotify": "5QDLhrAOJJdNAmCTJ8xMyW",
+      "yearSource": "2020 per MusicBrainz, Wikidata, curator; MusicBrainz recording db965fe4-9e56-4fc7-837b-b2a0dcdb3206 first released 2020-08-21; Wikidata Q98073193 published 2020-08-21"
+    },
+    {
+      "id": "glass-animals-heat-waves",
+      "title": "Heat Waves",
+      "artist": "Glass Animals",
+      "year": 2020,
+      "spotify": "02MWAaffLxlfxAUY7c5dvx",
+      "yearSource": "2020 per MusicBrainz, Wikidata, curator; MusicBrainz recording 9f61e4a7-d4c3-4d0d-a6e4-dc62e31e30db first released 2020-06-29; Wikidata Q104540815 published 2020-06-29"
+    },
+    {
+      "id": "olivia-rodrigo-drivers-license",
+      "title": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "year": 2021,
+      "spotify": "5wANPM4fQCJwkGd4rN57mH",
+      "yearSource": "2021 per MusicBrainz, Wikidata, curator; MusicBrainz recording 24a0dfdf-cdf1-4f70-b7de-275ae52631e0 first released 2021; Wikidata Q104774451 published 2021-01-08"
+    },
+    {
+      "id": "olivia-rodrigo-good-4-u",
+      "title": "good 4 u",
+      "artist": "Olivia Rodrigo",
+      "year": 2021,
+      "spotify": "4ZtFanR9U6ndgddUvNcjcG",
+      "yearSource": "2021 per MusicBrainz, Wikidata, curator; MusicBrainz recording 3f871dc2-ce65-46c0-a9e4-4cb83d1359a3 first released 2021; Wikidata Q106830344 published 2021-05-14"
+    },
+    {
+      "id": "ed-sheeran-bad-habits",
+      "title": "Bad Habits",
+      "artist": "Ed Sheeran",
+      "year": 2021,
+      "spotify": "6ex1Pz3pntgy4NPtxHXN2V",
+      "yearSource": "2021 per MusicBrainz, Wikidata, curator; MusicBrainz recording 2d24a8d7-66ad-40b2-8ae7-5f6fc9981646 first released 2021-06-25; Wikidata Q107341752 published 2021-06-25"
+    },
+    {
+      "id": "the-kid-laroi-and-justin-bieber-stay",
+      "title": "Stay",
+      "artist": "The Kid LAROI & Justin Bieber",
+      "year": 2021,
+      "spotify": "5Q3bOD4UmUtMmFD1u1pEXF",
+      "yearSource": "2021 per MusicBrainz, Wikidata, curator; MusicBrainz recording 137a8b53-a533-46fc-88af-297be4348575 first released 2021; Wikidata Q107439752 published 2021-07-09"
+    },
+    {
+      "id": "lil-nas-x-montero-call-me-by-your-name",
+      "title": "MONTERO (Call Me By Your Name)",
+      "artist": "Lil Nas X",
+      "year": 2021,
+      "spotify": "1SC5rEoYDGUK4NfG82494W",
+      "yearSource": "2021 per MusicBrainz, Wikidata, curator; MusicBrainz recording 1e3d9645-0f8f-4c99-b49b-b29f60bdf983 first released 2021; Wikidata Q105865170 published 2021-03-26"
+    },
+    {
+      "id": "adele-easy-on-me",
+      "title": "Easy on Me",
+      "artist": "Adele",
+      "year": 2021,
+      "spotify": "46IZ0fSY2mpAiktS3KOqds",
+      "yearSource": "2021 per MusicBrainz, Wikidata, curator; MusicBrainz recording a7720370-b5a1-49b0-983a-85081f0bcbfe first released 2021-10-14; Wikidata Q108805763 published 2021-10-15"
+    },
+    {
+      "id": "harry-styles-as-it-was",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "year": 2022,
+      "spotify": "4Dvkj6JhhA12EX05fT7y2e",
+      "yearSource": "2022 per MusicBrainz, Wikidata, curator; MusicBrainz recording 53969964-673a-4407-9396-3087be9245f6 first released 2022-04-01; Wikidata Q111397510 published 2022-04-01"
+    },
+    {
+      "id": "taylor-swift-anti-hero",
+      "title": "Anti-Hero",
+      "artist": "Taylor Swift",
+      "year": 2022,
+      "spotify": "02Zkkf2zMkwRGQjZ7T4p8f",
+      "yearSource": "2022 per MusicBrainz, Wikidata, curator; MusicBrainz recording 6bb9e766-97a5-440f-9173-99515493d2d4 first released 2022-10-21; Wikidata Q114721508 published 2022-10-21"
+    },
+    {
+      "id": "rema-calm-down",
+      "title": "Calm Down",
+      "artist": "Rema",
+      "year": 2022,
+      "spotify": "3BnDvpeuGOj21Ir2aVEtQo",
+      "yearSource": "2022 per MusicBrainz, Wikidata, curator; MusicBrainz recording e7d4a352-cf63-4c6d-8721-409ca57db03d first released 2022-02-10; Wikidata Q113669344 published 2022-01-01"
+    },
+    {
+      "id": "doja-cat-paint-the-town-red",
+      "title": "Paint the Town Red",
+      "artist": "Doja Cat",
+      "year": 2023,
+      "spotify": "56y1jOTK0XSvJzVv9vHQBK",
+      "yearSource": "2023 per MusicBrainz, Wikidata, curator; MusicBrainz recording f27f764c-faa9-4bd1-9187-397282ec93b6 first released 2023-08-04; Wikidata Q121167968 published 2023-08-04"
+    },
+    {
+      "id": "loreen-tattoo",
+      "title": "Tattoo",
+      "artist": "Loreen",
+      "year": 2023,
+      "spotify": "1DmW5Ep6ywYwxc2HMT5BG6",
+      "yearSource": "2023 per MusicBrainz, Wikidata, curator; MusicBrainz recording 8a878f89-5454-46b7-a445-42c4ebc95830 first released 2023-02-25; Wikidata Q116908303 published 2023-02-25"
+    },
+    {
+      "id": "dua-lipa-houdini",
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "year": 2023,
+      "spotify": "6D8y7Bck8h11byRY88Pt2z",
+      "yearSource": "2023 per MusicBrainz, Wikidata, curator; MusicBrainz recording 84a8fdcd-4753-439f-8a26-5a65fe52c1c3 first released 2023-11-09; Wikidata Q123273186 published 2023-11-10"
+    },
+    {
+      "id": "sabrina-carpenter-espresso",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "year": 2024,
+      "spotify": "2HRqTpkrJO5ggZyyK6NPWz",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording b013776b-4703-4f41-8743-25ac90abc623 first released 2024-04-11; Wikidata Q125450571 published 2024-04-11"
+    },
+    {
+      "id": "billie-eilish-birds-of-a-feather",
+      "title": "Birds of a Feather",
+      "artist": "Billie Eilish",
+      "year": 2024,
+      "spotify": "6dOtVTDdiauQNBQEDOtlAB",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording 3a7e1970-069c-4761-a6b2-9046e54406bc first released 2024-05-17; Wikidata Q126721841 published 2024-07-02"
+    },
+    {
+      "id": "benson-boone-beautiful-things",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "year": 2024,
+      "spotify": "3OD3UsYexvqEH6UHEFHrZu",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording 292effe0-7b50-4eee-bb16-cf470b2a503d first released 2024-01-18; Wikidata Q124422481 published 2024-01-18"
+    },
+    {
+      "id": "hozier-too-sweet",
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "year": 2024,
+      "spotify": "4APjAhy7QBjYM74XccNi0R",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording abc45ef4-a3a9-42bb-a14c-09c77f26936d first released 2024-03-22; Wikidata Q125482649 published 2024-03-22"
+    },
+    {
+      "id": "rose-and-bruno-mars-apt",
+      "title": "APT.",
+      "artist": "ROSÉ & Bruno Mars",
+      "year": 2024,
+      "spotify": "4wJ5Qq0jBN4ajy7ouZIV1c",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording 5dcf0f17-d13b-47c1-8386-fea1f5e25875 first released 2024-10-18; Wikidata Q130554183 published 2024-10-18"
+    },
+    {
+      "id": "lady-gaga-and-bruno-mars-die-with-a-smile",
+      "title": "Die with a Smile",
+      "artist": "Lady Gaga & Bruno Mars",
+      "year": 2024,
+      "spotify": "7so0lgd0zP2Sbgs2d7a1SZ",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording 098ed81a-fa33-4212-ac6d-2cc19dde5fef first released 2024-08-16; Wikidata Q129169212 published 2024-08-16"
+    },
+    {
+      "id": "chappell-roan-good-luck-babe",
+      "title": "Good Luck, Babe!",
+      "artist": "Chappell Roan",
+      "year": 2024,
+      "spotify": "0WbMK4wrZ1wFSty9F7FCgu",
+      "yearSource": "2024 per MusicBrainz, Wikidata, curator; MusicBrainz recording c88ece2b-ee87-4325-83ef-215cd258b6d6 first released 2024-04-05; Wikidata Q125688795 published 2024-04-05"
+    }
+  ]
+}
