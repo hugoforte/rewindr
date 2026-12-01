@@ -252,8 +252,7 @@ select {
 
 /* Turn */
 
-.play-button,
-.play {
+.play-link {
   margin-top: 1.25rem;
   font-size: 1.25rem;
   min-height: 4rem;

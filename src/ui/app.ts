@@ -3,6 +3,7 @@ import {
   currentPlayer,
   DEFAULT_TARGET,
   isCorrectPlacement,
+  MAX_NAME_LENGTH,
   MAX_PLAYERS,
   MAX_TARGET,
   MIN_TARGET,
@@ -19,6 +20,10 @@ import { loadGame, loadNames, saveGame, saveNames } from './storage';
 
 /** A saved game this recent is resumed straight away; an older one waits behind "Continue". */
 const RESUME_WITHIN_MS = 6 * 60 * 60 * 1000;
+/** Taps on a game action this soon after the screen changed are the tail of a double tap. */
+const TAP_GUARD_MS = 400;
+/** One browser tab for every song, reused, so past songs' titles do not pile up in tabs. */
+const SPOTIFY_TAB = 'rewindr-spotify';
 
 type View = 'home' | 'rules' | 'setup' | 'deal' | 'play';
 
@@ -31,6 +36,8 @@ interface Draft {
 interface Ui {
   view: View;
   game: GameState | null;
+  /** Whether the starting songs have been shown for this game. */
+  dealt: boolean;
   /** While listening: false on the "play the song" step, true on the "place it" step. */
   placing: boolean;
   gap: number | null;
@@ -66,6 +73,7 @@ function songCard(song: Song, extra = ''): HTMLElement {
 
 export class App {
   private ui: Ui;
+  private screenChangedAt = 0;
 
   constructor(private readonly root: HTMLElement) {
     const names = loadNames();
@@ -77,6 +85,7 @@ export class App {
     this.ui = {
       view: resume ? (saved.dealt ? 'play' : 'deal') : 'home',
       game: saved?.game ?? null,
+      dealt: saved?.dealt ?? false,
       placing: false,
       gap: null,
       draft: {
@@ -92,32 +101,69 @@ export class App {
     this.render();
   }
 
-  private set(patch: Partial<Ui>): void {
-    this.ui = { ...this.ui, ...patch };
-    const { game, view } = this.ui;
-    if (game && (view === 'deal' || view === 'play')) {
-      saveGame(
-        game.phase === 'over' ? null : { game, dealt: view === 'play', savedAt: Date.now() },
-      );
-    }
-    this.render();
-    window.scrollTo({ top: 0 });
+  /** Which screen is showing; a change of it scrolls to the top and arms the tap guard. */
+  private screenKey(): string {
+    const { view, game, placing } = this.ui;
+    return [view, game?.phase, placing, game?.current?.id].join('|');
   }
 
+  private set(patch: Partial<Ui>): void {
+    const before = this.screenKey();
+    this.ui = { ...this.ui, ...patch };
+    const { game, view } = this.ui;
+    if (view === 'play') this.ui.dealt = true;
+    if (game && (view === 'deal' || view === 'play')) {
+      saveGame(game.phase === 'over' ? null : { game, dealt: this.ui.dealt, savedAt: Date.now() });
+    }
+    this.render();
+    if (this.screenKey() !== before) {
+      this.screenChangedAt = Date.now();
+      window.scrollTo({ top: 0 });
+    }
+  }
+
+  /**
+   * Applies a game action, unless the screen changed a moment ago: the second tap of a double
+   * tap lands on whatever the new screen put in the same place, such as the next song's Skip.
+   */
   private act(action: Action): void {
+    if (Date.now() - this.screenChangedAt < TAP_GUARD_MS) return;
     this.set({ game: reduce(this.ui.game!, action), placing: false, gap: null });
   }
 
   private render(): void {
-    const view = {
-      home: () => this.home(),
-      rules: () => this.rules(),
-      setup: () => this.setup(),
-      deal: () => this.deal(),
-      play: () => this.play(),
-    }[this.ui.view]();
+    let view: HTMLElement;
+    try {
+      view = {
+        home: () => this.home(),
+        rules: () => this.rules(),
+        setup: () => this.setup(),
+        deal: () => this.deal(),
+        play: () => this.play(),
+      }[this.ui.view]();
+    } catch (error) {
+      // A saved game that cannot be shown would fail the same way on every reload; drop it.
+      console.error('rewindr: could not show this screen', error);
+      saveGame(null);
+      view = this.broken(error);
+    }
     this.root.replaceChildren(view);
     this.root.querySelector<HTMLElement>('[data-focus]')?.focus();
+  }
+
+  private broken(error: unknown): HTMLElement {
+    return h(
+      'section',
+      { class: 'screen' },
+      h('h1', null, 'Something went wrong'),
+      h('p', null, 'This game cannot go on. Sorry about that.'),
+      h('p', { class: 'fineprint' }, error instanceof Error ? error.message : String(error)),
+      h(
+        'button',
+        { class: 'primary', onClick: () => this.set({ view: 'home', game: null, dealt: false }) },
+        'Start over',
+      ),
+    );
   }
 
   // Screens
@@ -136,7 +182,10 @@ export class App {
         canContinue &&
           h(
             'button',
-            { class: 'primary', onClick: () => this.set({ view: 'play' }) },
+            {
+              class: 'primary',
+              onClick: () => this.set({ view: this.ui.dealt ? 'play' : 'deal' }),
+            },
             'Continue game',
           ),
         h(
@@ -199,7 +248,11 @@ export class App {
           'A song’s year is the year it was first released, on an album or a single, whichever came first.',
         ),
         h('li', null, 'Two songs from the same year can go either way round.'),
-        h('li', null, 'Song will not play? Skip it. Nobody loses anything and you get another.'),
+        h(
+          'li',
+          null,
+          'Song will not play? Skip it, and you get another. Skips are for songs that will not play, not for songs you do not know.',
+        ),
         h(
           'li',
           null,
@@ -244,6 +297,7 @@ export class App {
         this.set({
           view: 'deal',
           game,
+          dealt: false,
           placing: false,
           gap: null,
           error: null,
@@ -270,11 +324,17 @@ export class App {
               type: 'text',
               value: name,
               placeholder: `Player ${i + 1}`,
-              maxlength: 24,
+              maxlength: MAX_NAME_LENGTH,
               autocomplete: 'off',
               autocapitalize: 'words',
               'aria-label': `Player ${i + 1} name`,
               onInput: updateName(i),
+              // Enter (the keyboard's Go) moves to the next name; only the last one starts.
+              onKeydown: (event: KeyboardEvent) => {
+                if (event.key !== 'Enter' || i === draft.names.length - 1) return;
+                event.preventDefault();
+                this.root.querySelectorAll<HTMLInputElement>('.players input')[i + 1]?.focus();
+              },
               'data-focus': i === draft.names.length - 1 && name === '' && i > 1 ? true : undefined,
             }),
             h(
@@ -401,7 +461,7 @@ export class App {
     const endGame = () => {
       if (window.confirm('End this game? It cannot be resumed.')) {
         saveGame(null);
-        this.set({ view: 'home', game: null });
+        this.set({ view: 'home', game: null, dealt: false });
       }
     };
     return h(
@@ -445,9 +505,9 @@ export class App {
       h(
         'a',
         {
-          class: 'button primary play',
+          class: 'button primary play-link',
           href: trackUrl(id),
-          target: '_blank',
+          target: SPOTIFY_TAB,
           rel: 'noopener noreferrer',
         },
         '▶ Play on Spotify',
@@ -467,7 +527,7 @@ export class App {
           { class: 'primary', onClick: () => this.set({ placing: true, gap: null }) },
           'Heard it: place it',
         ),
-        h('button', { onClick: () => this.act({ type: 'skip' }) }, 'Skip this song'),
+        h('button', { onClick: () => this.act({ type: 'skip' }) }, 'Won’t play? Skip it'),
       ),
     );
   }
@@ -484,6 +544,8 @@ export class App {
           {
             class: this.ui.gap === gap ? 'gap-button selected' : 'gap-button',
             'aria-pressed': this.ui.gap === gap ? 'true' : 'false',
+            // Keep focus on the gap just chosen when the screen is redrawn.
+            'data-focus': this.ui.gap === gap ? true : undefined,
             onClick: () => this.set({ gap }),
           },
           this.ui.gap === gap
@@ -529,7 +591,7 @@ export class App {
     if (correct) {
       verdict = h(
         'p',
-        { class: 'verdict right' },
+        { class: 'verdict right', role: 'status' },
         won ? `${player.name} wins!` : 'Right! It stays on the timeline.',
       );
       timeline = h(
@@ -541,7 +603,7 @@ export class App {
       const belongs = rightGap(player.timeline, song.year);
       verdict = h(
         'p',
-        { class: 'verdict wrong' },
+        { class: 'verdict wrong', role: 'status' },
         `Not quite. You said ${gapLabel(player.timeline, gap).toLowerCase()}; it belongs ${gapLabel(player.timeline, belongs).toLowerCase()}.`,
       );
       const cards = player.timeline.map((s) => songCard(s));
@@ -602,10 +664,17 @@ export class App {
         { class: 'stack' },
         h(
           'button',
-          { class: 'primary', onClick: () => this.set({ view: 'setup', game: null, error: null }) },
+          {
+            class: 'primary',
+            onClick: () => this.set({ view: 'setup', game: null, dealt: false, error: null }),
+          },
           'New game',
         ),
-        h('button', { onClick: () => this.set({ view: 'home', game: null }) }, 'Home'),
+        h(
+          'button',
+          { onClick: () => this.set({ view: 'home', game: null, dealt: false }) },
+          'Home',
+        ),
       ),
     );
   }
