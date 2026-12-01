@@ -1,3 +1,4 @@
+import { MAX_TARGET, MIN_TARGET } from './game';
 import { isSong } from './pack';
 import type { GameState } from './types';
 
@@ -48,5 +49,29 @@ export function restoreGame(input: unknown): GameState | null {
     return null;
   }
   if (endReason !== null && endReason !== 'target' && endReason !== 'deck-empty') return null;
-  return input as unknown as GameState;
+  const game = input as unknown as GameState;
+  return holdsTogether(game) ? game : null;
+}
+
+/** The invariants the rules keep, so a save that breaks one is not played on and fails later. */
+function holdsTogether(game: GameState): boolean {
+  if (game.target < MIN_TARGET || game.target > MAX_TARGET) return false;
+  for (const p of game.players) {
+    for (let i = 1; i < p.timeline.length; i++) {
+      if (p.timeline[i - 1]!.year > p.timeline[i]!.year) return false;
+    }
+  }
+  if (game.result) {
+    const { gap } = game.result;
+    // A right answer is already in the timeline, so the gap it went in is one short of its end.
+    const length = game.players[game.seat]!.timeline.length - (game.result.correct ? 1 : 0);
+    if (!Number.isInteger(gap) || gap < 0 || gap > length) return false;
+  }
+  const ids = [
+    ...game.players.flatMap((p) => p.timeline),
+    ...game.deck,
+    ...game.discarded,
+    ...(game.phase === 'listening' ? [game.current!] : []),
+  ].map((s) => s.id);
+  return new Set(ids).size === ids.length;
 }

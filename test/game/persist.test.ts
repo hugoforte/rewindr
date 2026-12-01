@@ -28,4 +28,27 @@ describe('restoreGame', () => {
     expect(restoreGame({ ...state, seat: 7 })).toBeNull();
     expect(restoreGame({ ...state, current: null })).toBeNull();
   });
+
+  it('returns null for a save whose state the rules could never reach', () => {
+    const copy = () => JSON.parse(JSON.stringify(state));
+
+    const outOfRangeTarget = { ...copy(), target: 99 };
+    expect(restoreGame(outOfRangeTarget)).toBeNull();
+
+    const unsorted = copy();
+    const seat = unsorted.players[unsorted.seat];
+    seat.timeline = [
+      { ...seat.timeline[0], year: 2001 },
+      { ...seat.timeline[0], id: 'later', year: 1999 },
+    ];
+    expect(restoreGame(unsorted)).toBeNull();
+
+    const badGap = copy();
+    badGap.result.gap = 40;
+    expect(restoreGame(badGap)).toBeNull();
+
+    const duplicate = copy();
+    duplicate.deck.push(duplicate.deck[0]);
+    expect(restoreGame(duplicate)).toBeNull();
+  });
 });
