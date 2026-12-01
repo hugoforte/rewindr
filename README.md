@@ -94,10 +94,10 @@ A pack is a JSON file:
 
 The starter pack's songs were chosen by hand and checked with `tools/build-pack.mjs`, using open data only:
 
-- **Release year:** the earliest release date of the artist's studio recording of the song on [MusicBrainz](https://musicbrainz.org), checked against the publication date on [Wikidata](https://www.wikidata.org) and the year the curator expected. Each song's `yearSource` names the MusicBrainz recording and the Wikidata item it was checked against.
+- **Release year:** the earliest release date of the artist's studio recording of the song on [MusicBrainz](https://musicbrainz.org), checked against the publication date on [Wikidata](https://www.wikidata.org) and the year the curator expected. Each song's `yearSource` names the MusicBrainz recording, and the Wikidata item it was checked against when one was found.
 - **Spotify track id:** from the [ListenBrainz](https://listenbrainz.org) mapping of the MusicBrainz recording to Spotify tracks, preferring an id that Wikidata's "Spotify track ID" (P2207) also names. No Spotify API was used, and nothing was fetched from Spotify.
 
-To rebuild it, edit `tools/candidates.json` and run `npm run build:pack`. The script waits a second between requests, caches every response in `tools/.cache/`, and identifies itself with the `REWINDR_USER_AGENT` environment variable; set that to a name and a contact URL or email, as MusicBrainz and Wikimedia ask.
+To rebuild it, edit `tools/candidates.json` and run `npm run build:pack`. The script waits a second between requests, caches every response in `tools/.cache/`, and identifies itself with the `REWINDR_USER_AGENT` environment variable, which it refuses to run without: set it to a name and a contact URL or email, as MusicBrainz and Wikimedia ask. `node tools/build-pack.mjs --offline` rebuilds from the cache alone and needs no User-Agent.
 
 ## Data sources and licenses
 

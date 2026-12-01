@@ -8,8 +8,8 @@
 //               MusicBrainz recording to Spotify ids. Nothing here calls Spotify.
 //
 // Responses are cached in tools/.cache, so a rerun sends only what it has not asked before.
-// MusicBrainz and ListenBrainz get one request a second. Set REWINDR_USER_AGENT to identify
-// yourself as those services ask ("name/version ( contact-url-or-email )").
+// MusicBrainz and ListenBrainz get one request a second. REWINDR_USER_AGENT must identify you as
+// those services ask ("name/version ( contact-url-or-email )"); only --offline runs without it.
 //
 //   node tools/build-pack.mjs [--offline] [--per-decade 22]
 
@@ -24,7 +24,14 @@ const args = process.argv.slice(2);
 const offline = args.includes('--offline');
 const perDecadeArg = args.indexOf('--per-decade');
 const perDecade = perDecadeArg >= 0 ? Number(args[perDecadeArg + 1]) : 22;
-const userAgent = process.env.REWINDR_USER_AGENT || 'rewindr-pack-builder/0.1';
+const userAgent = process.env.REWINDR_USER_AGENT;
+if (!userAgent && !offline) {
+  // MusicBrainz asks every client to say who it is and how to reach them, and may block one that does not.
+  console.error(
+    'Set REWINDR_USER_AGENT to "name/version ( contact-url-or-email )" before fetching, or pass --offline to build from the cache.',
+  );
+  process.exit(1);
+}
 
 mkdirSync(cacheDir, { recursive: true });
 
@@ -158,7 +165,8 @@ SELECT ?song ?date ?spotify WHERE {
   const mine = rows.filter((r) => r.song.value.endsWith('/' + qid));
   const dates = mine
     .map((r) => r.date?.value)
-    .filter(Boolean)
+    // An "unknown value" date comes back as a blank-node URI, not a date, and must not sort first.
+    .filter((d) => typeof d === 'string' && /^\d{4}-/.test(d))
     .sort();
   const spotify = [...new Set(mine.map((r) => r.spotify?.value).filter(Boolean))];
   return { qid, date: dates[0] ?? null, spotify };
